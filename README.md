@@ -1,24 +1,10 @@
 Mek-lab Defeaturing Data Generator (v0)
 =======================================
 
-```mermaid
-flowchart TD
-  A[STEP 입력] --> B[FreeCAD headless import]
-  B --> C[Before metrics]
-  C --> D[후보 탐지/그룹핑]
-  D --> E{LLM 사용?}
-  E -->|Yes| F[LLM policy JSON 생성/검증]
-  E -->|No| G[규칙 기반 policy]
-  F --> H[Defeature 시도/로그]
-  G --> H
-  H --> I[defeatured.step 내보내기]
-  H --> J[operations/summary/before_metrics 저장]
-  J --> K[labels.json 템플릿 생성]
-  K --> L[LLM teacher 라벨 생성]
-  L --> M[datasets/defeature_train.jsonl append]
-  L --> N[reports/runs.csv append]
-  N --> O[report 재생성 (옵션)]
-```
+
+
+<img width="483" height="853" alt="image" src="https://github.com/user-attachments/assets/d33c9679-182f-433b-836c-cc360447191d" />
+
 
 목표
 ----
