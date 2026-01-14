@@ -1,0 +1,5 @@
+{
+  "mesh_size_mm": 3.0,
+  "small_hole_max_diameter_mm": 3.0,
+  "small_fillet_max_radius_mm": 1.0
+}

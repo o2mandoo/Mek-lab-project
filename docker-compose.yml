@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./:/app
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data
+      - ./eval:/app/eval
+    environment:
+      # Host LLM server (run on macOS host)
+      - LLM_BASE_URL=${LLM_BASE_URL:-http://host.docker.internal:8080}
+      - ARTIFACT_DIR=/app/artifacts
+      - LOG_LEVEL=INFO
+    working_dir: /app
+    tty: true
