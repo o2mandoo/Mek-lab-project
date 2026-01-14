@@ -199,3 +199,4 @@
 - `scripts/label_llm.py`: LLM_TEMPERATURE/LLM_SEED 적용 및 라벨 노트에 기록.
 - `notebooks/defeature_eval.ipynb`: feature_labels 기준 비교로 좁히고 temperature/seed 고정값 전달.
 - `AGENTS.md`, `README.md`: LLM_TEMPERATURE/LLM_SEED 문서화.
+- `README.md`: 한글 버전으로 재작성 및 머메이드 플로우차트(세로) 최상단 추가.
